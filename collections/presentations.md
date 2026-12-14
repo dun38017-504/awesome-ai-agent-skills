@@ -1,0 +1,28 @@
+# Presentations
+
+[All collections](../README.md)
+
+Try this prompt with a suitable project
+
+> Show May sales of 80 and June sales of 100 on one editable slide. Include the percentage change.
+
+Check the project instructions first. Descriptions come from catalog snapshots and may use the author’s language.
+
+| Repository | What it does | Stars | Checked | Guide |
+|---|---|---:|---|---|
+| [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) | Create beautiful slides on the web using a coding agent&#39;s frontend skills | 34,342 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-zarazhangrui-frontend-slides/) |
+| [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Huashu Design 3&#46;4 &#46; Type in an ant&#44; and retrieve the deliverables&#58; Web &#47; App prototype &#47; App Store promotional &#47; Small Red Book &#47;&#8230; | 32,142 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-alchaincyf-huashu-design/) |
+| [op7418/guizang-ppt-skill](https://github.com/op7418/guizang-ppt-skill) | Generate a horizontal flippage of PPT &#40;single HTML file&#41; containing WebGL background&#44; speaker view&#44; screen sync&#44; speech notes&#44; chapter&#8230; | 31,232 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-op7418-guizang-ppt-skill/) |
+| [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | Free&#44; open&#45;source AI Office suite&#58; Docs&#44; Sheets&#44; Slides&#44; PDF&#44; Markdown and HTML editors with a built&#45;in AI agent&#44; plus a &#96;genoffice&#96; CLI&#8230; | 14,516 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-genspark-ai-genoffice/) |
+| [chuspeeism/dashi-ppt-skill](https://github.com/chuspeeism/dashi-ppt-skill) | Use to produce PPTs&#44; presentations&#44; slides&#44; and reporting materials&#46; Dashi PPTs generate offline&#44; editable HTML presentations based on&#8230; | 11,783 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-chuspeeism-dashi-ppt-skill/) |
+| [nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer) | Agent skill that generates rich HTML pages or slide decks for diagrams&#44; diff reviews&#44; plan audits&#44; data tables&#44; and project recaps | 11,714 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-nicobailon-visual-explainer/) |
+| [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) | Agent skill that turns natural language&#44; code&#44; Terraform&#47;K8s&#44; SQL&#44; OpenAPI&#44; AsyncAPI&#44; Protobuf and GraphQL sources into editable&#44; tested&#8230; | 11,248 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-agents365-ai-drawio-skill/) |
+| [ningzimu/codex-ppt-skill](https://github.com/ningzimu/codex-ppt-skill) | GPT&#45;Image&#45;2 PPT Generator Skill for Creating Image&#45;Based PowerPoint Presentations in Codex and Other Skill&#45;Compatible Agents | 8,504 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-ningzimu-codex-ppt-skill/) |
+| [zLanqing/codex-claude-academic-skills](https://github.com/zLanqing/codex-claude-academic-skills) | This warehouse contains three Skills for academic scientists&#44; covering the full research stream from literature reading&#44; dissertation&#8230; | 6,660 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-zlanqing-codex-claude-academic-skills/) |
+| [bangtutorial/bang-motion](https://github.com/bangtutorial/bang-motion) | Agent skill for browser motion graphics &#8212; openers&#44; promos&#44; bumpers&#44; kinetic typography&#44; and five explainer styles that move like video&#44;&#8230; | 3,717 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-bangtutorial-bang-motion/) |
+| [yb2460/harness-anything](https://github.com/yb2460/harness-anything) | WPS Office CLI &#45; JSON Data Driver PPT Auto Generate &#43; Command Line Controls WPS Text&#47;Table&#47; Presentation | 3,360 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-yb2460-harness-anything/) |
+| [JuneYaooo/gpt-image2-ppt-skills](https://github.com/JuneYaooo/gpt-image2-ppt-skills) | Clone any &#46;pptx into your own deck &#8212; OpenAI gpt&#45;image&#45;2 mimics the layout&#44; you supply the content&#46; 10 bundled styles&#46; &#124; 把任何 &#46;pptx&#8230; | 1,547 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-juneyaooo-gpt-image2-ppt-skills/) |
+| [nexu-io/codex-slides](https://github.com/nexu-io/codex-slides) | &#127912; Open&#45;source AI slide studio inside Codex&#58; image&#45;native decks&#44; every slide a full visual canvas&#46; &#9889; 10&#43; high&#45;quality slides in &#126;4&#8211;5&#8230; | 1,015 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-nexu-io-codex-slides/) |
+| [sunbigfly/ppt-agent-skills](https://github.com/sunbigfly/ppt-agent-skills) | A code&#45;driven submission development presentation&#46; | 938 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-sunbigfly-ppt-agent-skills/) |
+| [tfriedel/claude-office-skills](https://github.com/tfriedel/claude-office-skills) | Office document creation and editing skills for Claude Code &#45; PPTX&#44; DOCX&#44; XLSX&#44; and PDF workflows with automation support | 854 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-tfriedel-claude-office-skills/) |
+| [xiao24bei/xiaobei-skill](https://github.com/xiao24bei/xiaobei-skill) | The first study of the AI scientific work stream in Xiaobei&#58; PowerPoint&#44; which works in a multiAgent hive model&#44; is re&#45;engineered the&#8230; | 679 | 2026-12-12 | [Skills](https://hotskills.app/skills/github-xiao24bei-xiaobei-skill/) |
